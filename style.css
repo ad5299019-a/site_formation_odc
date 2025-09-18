@@ -1,0 +1,204 @@
+nav{
+    align-items: center;
+    display: flex;
+    
+}
+ 
+nav ul li{
+    display: inline-block;
+    padding-right: 10px;
+    overflow: hidden;
+  
+}
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+
+}
+nav ul li:hover a{
+        color: rgb(58, 5, 183);
+}
+
+ul{
+    margin-left: 60%;
+    
+}
+section img{
+    width: 100%;
+
+}
+.service{
+    text-align: center;
+}
+
+
+.voyage{
+margin-left: 30px;
+}
+
+#granddiv{
+    display:flex;
+    justify-content: center;
+    
+    }
+.div:hover{
+        background-color: brown;
+    }
+
+.div{
+    background-color: blueviolet;
+    padding: 10px;
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+    justify-content: center;
+    
+}
+.div p{
+    color: white;
+    padding-top: 20px;
+    
+}
+
+.fi-rr-home{
+    color: white;
+    margin-top: 20px;
+}
+
+.femme img{
+             height: 350px;
+             width: 450px;
+}
+
+#nsection{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+h4{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.divar{
+    background-color: darkgrey;
+    padding: 15px;
+    margin-top: 20px;
+    height: 300px;
+    width: 500px;
+}
+
+.secdiv img{
+    height: 300px;
+    width: 300px;
+   
+}
+.secdiv h2, p{
+    text-align: center;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.secdiv{
+     border: 2px solid black;
+     margin-right: 20px;
+}
+#granddiv2{
+    display: flex;
+    padding-left:12%;
+    padding-right:15%;
+}
+
+#btn{
+    background-color: blueviolet;
+    font-size: 20px;
+    color: white;
+    margin-left: 17%;
+    margin-bottom: 5%;
+    padding: 2%;
+    border-radius: 5px;
+     
+}
+#btn2{
+     background-color: blueviolet;
+    font-size: 20px;
+    color: white;
+     border-radius: 5px;
+      padding: 1%;
+}
+
+
+#btn:hover{
+    background-color: blue;
+}
+
+#second{
+    text-align: center;
+    padding-left: 15%;
+    padding-right: 15%;
+    margin-top: 5%;
+}
+#second h2{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+footer{
+    background-color: black;
+    display: flex;
+    margin-top: 3%;
+}
+
+footer div{
+    margin-right: 10%;
+    margin-left: 10%;
+    text-align: left;
+    padding-top:3%;
+    
+}
+
+footer div h3{
+    color: white;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.divsec{
+    color: white;
+    font-size: 7px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.slide img{
+    width: 100%;
+    height: 400px;
+}
+.bouton-div1{
+    color: white;
+    background-color: black;
+    border: none;
+    font-size: 20px;
+}
+
+.bouton-div1:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+}
+
+.bouton-div2{
+    color: rgb(255, 255, 255);
+    background-color: black;
+    border: none;
+    font-size: 20px;
+}
+.bouton-div2:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border: none;
+}
